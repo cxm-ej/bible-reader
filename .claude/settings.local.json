@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(npx shadcn@latest add badge popover select separator tooltip)",
+      "Bash(npx shadcn@latest add dialog input label textarea switch)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
